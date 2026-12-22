@@ -70,16 +70,6 @@ const tushar = {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛒 ShopSphere (Open Source)</h3>
-      <p><b>10 issue-linked pull requests</b> to a MERN e-commerce app: order totals from database prices, stock updates on orders, mobile-responsive layout, dark mode, debounced search and API hardening.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-0d0d1a?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Node.js-0d0d1a?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
-        <img src="https://img.shields.io/badge/MongoDB-0d0d1a?style=flat-square&logo=mongodb&logoColor=47A248" />
-      </p>
-      <a href="https://github.com/tusharrr5/shopsphere">💻 Code</a>
-    </td>
-    <td width="50%" valign="top">
       <h3>🧩 DSA in C++</h3>
       <p>My semester-3 <b>Data Structures &amp; Algorithms</b> class code and assignments, written in <b>C++</b>.</p>
       <p>
