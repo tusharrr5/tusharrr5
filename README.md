@@ -1,111 +1,90 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Tushar Bhojwani — Full-Stack Developer" width="100%" />
+  <img src="./assets/header.svg" alt="Tushar Bhojwani, full-stack developer. B.Tech CSE (AI/ML) at Mirai School of Technology, AWS Student Builder Campus Leader, open to internships." width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tushar-bhojwani05"><img src="https://img.shields.io/badge/LinkedIn-Tushar%20Bhojwani-2b7bff?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0d0d1a" alt="LinkedIn" /></a>
-  <a href="mailto:tusharbhojwani.99@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hi-e23636?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d1a" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=tusharrr5&label=Profile%20Views&color=e23636&style=for-the-badge" alt="Profile views" />
+  <a href="https://tusharbhojwani.vercel.app"><img src="https://img.shields.io/badge/Portfolio-See%20my%20work-2b7bff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0d1a" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/tushar-bhojwani05"><img src="https://img.shields.io/badge/LinkedIn-Connect-2b7bff?style=for-the-badge&labelColor=0d0d1a" alt="LinkedIn" /></a>
+  <a href="mailto:tusharbhojwani.99@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-e23636?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d1a" alt="Email" /></a>
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+I build full-stack apps and developer tools in **TypeScript and Python**. Lately that means software that checks other software: what a pull request could break, or whether an AI agent really did what it said.
 
-## 🕷️ About Me
+I'm a B.Tech CSE (AI/ML) student at Mirai School of Technology (2025–2029) in Delhi, and the AWS Student Builder Campus Leader there, with 300+ students onboarded.
 
-```js
-const tushar = {
-  role:        "Full-Stack Developer (MERN)",
-  education:   "B.Tech CSE (AI/ML) @ Mirai School of Technology · 2025–2029",
-  basedIn:     "Delhi, India 🇮🇳",
-  stack:       ["MongoDB", "Express.js", "React", "Node.js"],
-  problemSolving: "C++ & Data Structures / Algorithms",
-  community:   "AWS Student Builder Campus Leader — 300+ students onboarded",
-  lookingFor:  "Internships — SDE / Full-Stack",
-};
-```
-
-- 🕸️ I like spinning ideas into **full-stack web apps** — from the database to the UI.
-- 🧠 Sharpening my **DSA in C++** one problem at a time.
-- 🤝 Opened **10 pull requests** on a team MERN e-commerce project (bug fixes + features).
-- 🎯 Currently **open to internships**, so feel free to reach out!
+**🎯 I'm looking for SDE and full-stack internships.** [Email me](mailto:tusharbhojwani.99@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/tushar-bhojwani05).
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🧰 Tech I Swing With
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,js,html,css,react,nodejs,express,mongodb,git,github,vscode,vercel&perline=6&theme=dark" alt="Tech stack" />
-</p>
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 🚀 Featured Projects
+## 🕸️ Featured projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎓 Course Management System</h3>
-      <p>Full-stack course catalog with <b>JWT auth</b>, <b>role-based access control</b>, an admin dashboard for course CRUD, and a public catalog with search and sorting.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React-0d0d1a?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Node.js-0d0d1a?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
-        <img src="https://img.shields.io/badge/Express-0d0d1a?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-0d0d1a?style=flat-square&logo=mongodb&logoColor=47A248" />
-      </p>
-      <a href="https://course-management-system-jade-pi.vercel.app">🌐 Live</a> ·
-      <a href="https://github.com/tusharrr5/course-management-system">💻 Code</a>
+      <a href="https://diffwatch.tusharbhojwani.tech"><img src="./assets/diffwatch.jpg" width="100%" alt="DiffWatch comment on a pull request, listing a breaking rename, the affected files and the tests to run" /></a>
+      <h3>DiffWatch</h3>
+      <p>Shows what a TypeScript pull request could break: which exports changed, who depends on them and which tests to run. Every finding comes with its import path as evidence. Ships as a CLI and a GitHub Action.</p>
+      <p><code>TypeScript</code> <code>Node.js</code> <code>GitHub Actions</code></p>
+      <p><a href="https://diffwatch.tusharbhojwani.tech"><b>Website</b></a> · <a href="https://github.com/tusharrr5/diffwatch"><b>Code</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🍱 FoodShare</h3>
-      <p>Connects restaurants and individuals with surplus food to <b>NGOs and volunteers</b>. Separate dashboards for donors, NGOs and admins, with tracking from <i>listed → picked up → delivered</i>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Node.js-0d0d1a?style=flat-square&logo=nodedotjs&logoColor=5FA04E" />
-        <img src="https://img.shields.io/badge/Express-0d0d1a?style=flat-square&logo=express&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-0d0d1a?style=flat-square&logo=mongodb&logoColor=47A248" />
-        <img src="https://img.shields.io/badge/EJS-0d0d1a?style=flat-square&logo=ejs&logoColor=B4CA65" />
-      </p>
-      <a href="https://food-waste-redistribution-gilt.vercel.app">🌐 Live</a> ·
-      <a href="https://github.com/tusharrr5/food-waste-redistribution">💻 Code</a>
+      <a href="https://evalkit.tusharbhojwani.tech"><img src="./assets/evalkit.jpg" width="100%" alt="EvalKit dashboard comparing two agent versions, one blocked and one approved by the release gate" /></a>
+      <h3>EvalKit</h3>
+      <p>Tests AI appointment agents against what actually landed in the database. In its recorded Gemini benchmark, a fixed agent went from 14 to 30 of 30 scenarios passed, with no false confirmations or duplicate bookings.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>React</code></p>
+      <p><a href="https://evalkit.tusharbhojwani.tech"><b>Live dashboard</b></a> · <a href="https://github.com/tusharrr5/evalkit"><b>Code</b></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧩 DSA in C++</h3>
-      <p>My semester-3 <b>Data Structures &amp; Algorithms</b> class code and assignments, written in <b>C++</b>.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C++-0d0d1a?style=flat-square&logo=cplusplus&logoColor=00599C" />
-      </p>
-      <a href="https://github.com/tusharrr5/DSA_SEM3">💻 Code</a>
+      <a href="https://main.d3egmt8ynmk18k.amplifyapp.com"><img src="./assets/shiftsafe.jpg" width="100%" alt="ShiftSafe warning of dense fog during a morning shift and suggesting a later start" /></a>
+      <h3>ShiftSafe</h3>
+      <p>Helps Delhi NCR delivery riders plan shifts around fog, cold and bad air, in English and Hindi. It compares start times to find one with fewer risky hours. Built for Winter Hacks (WeMakeDevs × AWS).</p>
+      <p><code>TypeScript</code> <code>React</code> <code>AWS Lambda</code> <code>DynamoDB</code></p>
+      <p><a href="https://main.d3egmt8ynmk18k.amplifyapp.com"><b>Live app</b></a> · <a href="https://github.com/tusharrr5/shiftsafe"><b>Code</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://tusharrr5.github.io/Spiderman_Game/"><img src="./assets/web-slinger.gif" width="100%" alt="Web-Slinger gameplay: a combo, a parry and a special attack on a city rooftop" /></a>
+      <h3>Web-Slinger: Night Patrol</h3>
+      <p>A side-scrolling Spider-Man fan game with web-swinging, parries, boss fights and a five-chapter story. It runs in the browser on desktop; the first load is about 70 MB. Unofficial and non-commercial.</p>
+      <p><code>Godot 4</code> <code>GDScript</code> <code>Python</code></p>
+      <p><a href="https://tusharrr5.github.io/Spiderman_Game/"><b>Play it</b></a> · <a href="https://github.com/tusharrr5/Spiderman_Game"><b>Code</b></a></p>
     </td>
   </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## 📊 GitHub Web Stats
-
-<p align="center">
-  <img height="170" src="https://github-stats-extended.vercel.app/api?username=tusharrr5&show_icons=true&hide_rank=true&hide_border=false&bg_color=0d0d1a&title_color=e23636&icon_color=2b7bff&text_color=c9d1f5&border_color=2b7bff&custom_title=Tushar's%20Web%20Stats" alt="GitHub stats" />
-  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tusharrr5&layout=compact&hide=jupyter%20notebook&bg_color=0d0d1a&title_color=e23636&text_color=c9d1f5&border_color=2b7bff" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=tusharrr5&background=0d0d1a&ring=e23636&fire=e23636&currStreakLabel=e23636&sideLabels=2b7bff&currStreakNum=f2f4ff&sideNums=f2f4ff&dates=9aa3c7&stroke=2b7bff&border=2b7bff" alt="GitHub streak" />
-</p>
+**Also worth a look:** [Bound](https://github.com/tusharrr5/Bound), a hackathon backend that stops an AI shopping agent from spending money you didn't approve, even when a product page tricks it.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🤝 Let's Connect
+## 🤝 Open source
+
+Some of my merged pull requests:
+
+| Project | What I changed |
+| :--- | :--- |
+| [**Meshery**](https://github.com/meshery/meshery) | [Fixed how MeshSync resource IDs resolve during registration](https://github.com/meshery/meshery/pull/24316) |
+| [**Meshery Playground**](https://github.com/meshery/play) | [Restored the broken site deployment](https://github.com/meshery/play/pull/330) |
+| [**Music Blocks**](https://github.com/sugarlabs/musicblocks) | [Made a typed tempo apply before it is saved](https://github.com/sugarlabs/musicblocks/pull/11544) |
+| [**Stella**](https://github.com/stella/stella) | [Added CI checks for the mobile Kotlin code](https://github.com/stella/stella/pull/12876) and [for Dockerfiles](https://github.com/stella/stella/pull/12868) |
+| [**Open Food Facts**](https://github.com/openfoodfacts/openfoodfacts-explorer) | [Localized facet pages and unified product navigation](https://github.com/openfoodfacts/openfoodfacts-explorer/pull/2274) |
+| [**GEARBOx**](https://github.com/chicagopcdc/gearbox-frontend) | [Fixed keyboard selection for address suggestions](https://github.com/chicagopcdc/gearbox-frontend/pull/423) |
+
+[See all my merged pull requests →](https://github.com/search?q=author%3Atusharrr5+type%3Apr+is%3Amerged+-user%3Atusharrr5&type=pullrequests)
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 🧰 Tech I swing with
 
 <p align="center">
-  I'm always up for collaborating on web projects, hackathons or open source. Drop me a message!
-  <br/><br/>
-  <a href="https://www.linkedin.com/in/tushar-bhojwani05"><img src="https://img.shields.io/badge/LinkedIn-0d0d1a?style=for-the-badge&logo=linkedin&logoColor=2b7bff" /></a>
-  <a href="mailto:tusharbhojwani.99@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d0d1a?style=for-the-badge&logo=gmail&logoColor=e23636" /></a>
-  <a href="https://github.com/tusharrr5"><img src="https://img.shields.io/badge/GitHub-0d0d1a?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,py,fastapi,postgres,mongodb,aws,docker,githubactions,cpp,godot&perline=8&theme=dark" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, Python, FastAPI, PostgreSQL, MongoDB, AWS, Docker, GitHub Actions, C++ and Godot" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=tusharrr5&show_icons=true&hide_rank=true&hide=stars&bg_color=0d0d1a&title_color=ff5c5c&icon_color=2b7bff&text_color=c9d1f5&border_color=26305c&custom_title=GitHub%20activity" alt="GitHub activity: commits, pull requests, issues and repositories contributed to" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=tusharrr5&layout=compact&hide=jupyter%20notebook&bg_color=0d0d1a&title_color=ff5c5c&text_color=c9d1f5&border_color=26305c" alt="Most used languages" />
 </p>
 
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Thanks for swinging by" />
 </p>
-# github_profile
