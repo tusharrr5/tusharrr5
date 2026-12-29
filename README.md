@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tusharbhojwani.vercel.app"><img src="https://img.shields.io/badge/Portfolio-See%20my%20work-2b7bff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0d1a" alt="Portfolio" /></a>
+  <a href="https://tusharbhojwani.tech"><img src="https://img.shields.io/badge/Portfolio-See%20my%20work-2b7bff?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d0d1a" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/tushar-bhojwani05"><img src="https://img.shields.io/badge/LinkedIn-Connect-2b7bff?style=for-the-badge&labelColor=0d0d1a" alt="LinkedIn" /></a>
   <a href="mailto:tusharbhojwani.99@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-e23636?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0d0d1a" alt="Email" /></a>
 </p>
